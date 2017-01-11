@@ -1,4 +1,4 @@
-1> Detect WRIST UP in Gear
+
 
 ``` 
 <tizen:privilege name="http://tizen.org/privilege/setting"/>
